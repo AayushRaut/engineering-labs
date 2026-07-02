@@ -1,0 +1,88 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+htmlcov/
+.coverage
+.coverage.*
+
+# ==========================
+# Environments
+# ==========================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# uv
+# (uv.lock IS committed per project for reproducibility)
+
+# ==========================
+# Secrets & config
+# ==========================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+credentials.json
+
+# ==========================
+# Data & models (keep only small samples)
+# ==========================
+data/raw/
+data/interim/
+data/processed/
+**/data/raw/
+**/data/interim/
+**/data/processed/
+*.parquet
+*.feather
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.onnx
+*.pkl
+*.joblib
+# keep committed sample fixtures
+!datasets/sample/**
+!**/data/sample/**
+
+# ==========================
+# ML tooling / experiment outputs
+# ==========================
+wandb/
+mlruns/
+outputs/
+logs/
+*.log
+.cache/
+
+# ==========================
+# Editors / OS
+# ==========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================
+# Node (only if a project uses a JS frontend)
+# ==========================
+node_modules/

@@ -1,0 +1,16 @@
+# Only needed for multi-service projects (API + vector store + db, etc.).
+# Delete this file if the project is a single container.
+services:
+  app:
+    build: .
+    env_file: .env
+    # ports:
+    #   - "8000:8000"
+    # depends_on:
+    #   - vectordb
+
+  # Example dependency service (uncomment / adapt as needed):
+  # vectordb:
+  #   image: qdrant/qdrant:latest
+  #   ports:
+  #     - "6333:6333"

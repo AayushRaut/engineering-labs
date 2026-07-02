@@ -1,0 +1,18 @@
+# Project-local ignores (the repo root .gitignore covers most of this too).
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.env
+!.env.example
+
+# data & models (keep small samples in data/sample/)
+data/raw/
+data/processed/
+*.pt
+*.pkl
+*.parquet
+!data/sample/**

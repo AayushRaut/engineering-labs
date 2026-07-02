@@ -1,0 +1,3 @@
+# Fallback dependency list for pip users and Docker.
+# Prefer `uv sync` (reads pyproject.toml). Keep this in sync with pyproject.
+# Pin versions when you add real dependencies, e.g. pandas==2.2.2
